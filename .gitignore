@@ -1,0 +1,30 @@
+# Archivos generados por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+
+# Editores de código
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.suo
+
+# Archivos temporales
+*.tmp
+*.log
+*.pidb
+*.booproj
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
